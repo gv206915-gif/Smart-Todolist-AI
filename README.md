@@ -19,5 +19,5 @@ A Python-based smart to-do list application that helps users manage tasks and au
 ## How to Run
 
 ```bash
-python smart_todo.py
+python smart_todolist.py
 ```
